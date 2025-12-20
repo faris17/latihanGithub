@@ -1,1 +1,3 @@
 Latihan github
+
+- Latihan github: clone and push update.
